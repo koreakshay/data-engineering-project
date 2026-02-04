@@ -1,1 +1,27 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+*.env
+
+# Python virtual environments
+venv/
+.env/
+
+# Pytest cache
+.cache/
+
+# Local configuration files
+*.local
+
+# Logs
+*.log
+
+# Data files (PostgreSQL, large datasets, etc.)
+ny_taxi_postgres_data/
 *.parquet
